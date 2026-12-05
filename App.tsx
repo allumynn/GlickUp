@@ -1,4 +1,5 @@
 
+import CartoonBackground from './components/CartoonBackground';
 import React, { useState, useEffect } from 'react';
 import { 
   View, 
@@ -102,6 +103,7 @@ const App: React.FC = () => {
       
       {/* Background Decorativo (Simulado com Views) */}
       <View style={styles.background}>
+        <CartoonBackground />
         <View style={[styles.blob, styles.blob1, { opacity: activeSection === Page.Home ? 0.3 : 0.1 }]} />
         <View style={[styles.blob, styles.blob2, { opacity: activeSection === Page.Physiology ? 0.3 : 0.1 }]} />
         <View style={[styles.blob, styles.blob3, { opacity: activeSection === Page.Carbs ? 0.2 : 0.05 }]} />
@@ -165,7 +167,7 @@ const styles = StyleSheet.create({
     fontWeight: '900',
     color: '#FFFFFF',
     letterSpacing: 1.5,
-    fontFamily: Platform.OS === 'web' ? 'Outfit, sans-serif' : undefined,
+    fontFamily: Platform.OS === 'web' ? '"Bangers", "Comic Neue", sans-serif' : undefined,
   },
   background: {
     ...StyleSheet.absoluteFillObject,

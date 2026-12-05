@@ -12,6 +12,7 @@ import {
   Info,
   Orbit
 } from 'lucide-react';
+import { CartoonIcon } from './components/CartoonIcons';
 
 export const COLORS = {
   navy: '#0A192F',
@@ -27,7 +28,7 @@ export const QUICK_ACTIONS = [
     id: 'sos',
     title: 'S.O.S',
     subtitle: 'Sintomas agudos',
-    icon: <AlertTriangle color="#EF4444" size={32} />,
+    icon: <CartoonIcon name="sos" size={40} />,
     color: 'rgba(239, 68, 68, 0.1)',
     tag: 'Emergência'
   },
@@ -35,7 +36,7 @@ export const QUICK_ACTIONS = [
     id: 'carbs',
     title: 'Check de Carbs',
     subtitle: 'Contagem e doses',
-    icon: <Apple color="#EAB308" size={32} />,
+    icon: <CartoonIcon name="apple" size={40} />,
     color: 'rgba(234, 179, 8, 0.1)',
     tag: 'Alimentação'
   },
@@ -43,15 +44,15 @@ export const QUICK_ACTIONS = [
     id: 'physiology',
     title: 'O Sistema',
     subtitle: 'Fisiologia básica',
-    icon: <Orbit color="#22C55E" size={32} />,
+    icon: <CartoonIcon name="pancreas" size={40} />,
     color: 'rgba(34, 197, 94, 0.1)',
     tag: 'Educação'
   },
   {
     id: 'chatbot',
-    title: 'Pâncreo',
+    title: 'Pancras',
     subtitle: 'Tire suas dúvidas',
-    icon: <MessageSquare color="#A855F7" size={32} />,
+    icon: <CartoonIcon name="chat" size={40} />,
     color: 'rgba(168, 85, 247, 0.1)',
     tag: 'IA'
   }
