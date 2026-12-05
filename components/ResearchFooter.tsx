@@ -192,7 +192,8 @@ const styles = StyleSheet.create({
   },
   infoButton: {
     backgroundColor: 'rgba(30, 41, 59, 0.7)',
-    borderWidth: 1,
+    borderWidth: 2,
+    boxShadow: '3px 3px 0px rgba(96, 165, 250, 0.35)',
     borderColor: 'rgba(255, 255, 255, 0.12)',
     paddingHorizontal: 10,
     paddingVertical: 5,
@@ -220,7 +221,8 @@ const styles = StyleSheet.create({
   modalContent: {
     backgroundColor: '#0F172A',
     borderRadius: 12,
-    borderWidth: 1,
+    borderWidth: 2,
+    boxShadow: '3px 3px 0px rgba(96, 165, 250, 0.35)',
     borderColor: 'rgba(255, 255, 255, 0.15)',
     width: '100%',
     maxWidth: 620,
@@ -261,8 +263,9 @@ const styles = StyleSheet.create({
   },
   metaBox: {
     backgroundColor: 'rgba(30, 41, 59, 0.6)',
-    borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.08)',
+    borderWidth: 2,
+    boxShadow: '3px 3px 0px rgba(96, 165, 250, 0.35)',
+    borderColor: 'rgba(255, 255, 255, 0.28)',
     borderRadius: 8,
     padding: 12,
   },
@@ -287,7 +290,8 @@ const styles = StyleSheet.create({
   },
   statusPill: {
     backgroundColor: 'rgba(59, 130, 246, 0.12)',
-    borderWidth: 1,
+    borderWidth: 2,
+    boxShadow: '3px 3px 0px rgba(96, 165, 250, 0.35)',
     borderColor: 'rgba(59, 130, 246, 0.3)',
     paddingHorizontal: 8,
     paddingVertical: 3,
@@ -300,7 +304,8 @@ const styles = StyleSheet.create({
   },
   funderPill: {
     backgroundColor: 'rgba(16, 185, 129, 0.12)',
-    borderWidth: 1,
+    borderWidth: 2,
+    boxShadow: '3px 3px 0px rgba(96, 165, 250, 0.35)',
     borderColor: 'rgba(16, 185, 129, 0.3)',
     paddingHorizontal: 8,
     paddingVertical: 3,
@@ -313,7 +318,8 @@ const styles = StyleSheet.create({
   },
   sectionBlock: {
     backgroundColor: 'rgba(30, 41, 59, 0.4)',
-    borderWidth: 1,
+    borderWidth: 2,
+    boxShadow: '3px 3px 0px rgba(96, 165, 250, 0.35)',
     borderColor: 'rgba(255, 255, 255, 0.06)',
     borderRadius: 8,
     padding: 12,
@@ -326,8 +332,9 @@ const styles = StyleSheet.create({
     marginBottom: 10,
   },
   tableContainer: {
-    borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.08)',
+    borderWidth: 2,
+    boxShadow: '3px 3px 0px rgba(96, 165, 250, 0.35)',
+    borderColor: 'rgba(255, 255, 255, 0.28)',
     borderRadius: 6,
     overflow: 'hidden',
   },
@@ -379,7 +386,8 @@ const styles = StyleSheet.create({
   },
   ethicsBox: {
     backgroundColor: 'rgba(15, 23, 42, 0.6)',
-    borderWidth: 1,
+    borderWidth: 2,
+    boxShadow: '3px 3px 0px rgba(96, 165, 250, 0.35)',
     borderColor: 'rgba(255, 255, 255, 0.06)',
     borderRadius: 6,
     padding: 10,
@@ -410,7 +418,8 @@ const styles = StyleSheet.create({
     paddingVertical: 6,
     paddingHorizontal: 16,
     borderRadius: 6,
-    borderWidth: 1,
+    borderWidth: 2,
+    boxShadow: '3px 3px 0px rgba(96, 165, 250, 0.35)',
     borderColor: 'rgba(255, 255, 255, 0.12)',
   },
   modalCloseCtaText: {

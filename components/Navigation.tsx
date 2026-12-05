@@ -7,14 +7,7 @@ import {
   StyleSheet, 
   Platform 
 } from 'react-native';
-import { 
-  Home, 
-  Info, 
-  Droplet, 
-  Apple, 
-  AlertCircle, 
-  MessageCircle 
-} from 'lucide-react';
+import { CartoonIcon, CartoonIconName } from './CartoonIcons';
 import { Page } from '../types';
 
 export interface NavigationProps {
@@ -24,12 +17,12 @@ export interface NavigationProps {
 
 const Navigation: React.FC<NavigationProps> = ({ activeSection, setActiveSection }) => {
   const navItems = [
-    { id: Page.Home, icon: Home, label: 'Início' },
-    { id: Page.Physiology, icon: Info, label: 'Fisio' },
-    { id: Page.Insulin, icon: Droplet, label: 'Insulina' },
-    { id: Page.Carbs, icon: Apple, label: 'Carbs' },
-    { id: Page.SOS, icon: AlertCircle, label: 'S.O.S' },
-    { id: Page.Chatbot, icon: MessageCircle, label: 'Pâncreo' },
+    { id: Page.Home, icon: 'home' as CartoonIconName, label: 'Início' },
+    { id: Page.Physiology, icon: 'pancreas' as CartoonIconName, label: 'Fisio' },
+    { id: Page.Insulin, icon: 'drop' as CartoonIconName, label: 'Insulina' },
+    { id: Page.Carbs, icon: 'apple' as CartoonIconName, label: 'Carbs' },
+    { id: Page.SOS, icon: 'sos' as CartoonIconName, label: 'S.O.S' },
+    { id: Page.Chatbot, icon: 'chat' as CartoonIconName, label: 'Pancras' },
   ];
 
   return (
@@ -43,10 +36,7 @@ const Navigation: React.FC<NavigationProps> = ({ activeSection, setActiveSection
               onPress={() => setActiveSection(item.id)}
               style={[styles.tabItem, isActive && styles.activeTabItem]}
             >
-              <item.icon 
-                size={20} 
-                color={isActive ? '#FFFFFF' : '#64748B'} 
-              />
+              <CartoonIcon name={item.icon} size={26} muted={!isActive} />
               <Text style={[styles.label, isActive && styles.activeLabel]}>
                 {item.label}
               </Text>
@@ -72,8 +62,9 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(255, 255, 255, 0.05)',
     borderRadius: 30,
     padding: 8,
-    borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.1)',
+    borderWidth: 2,
+    boxShadow: '3px 3px 0px rgba(96, 165, 250, 0.35)',
+    borderColor: 'rgba(255, 255, 255, 0.28)',
     width: '100%',
     maxWidth: 500,
     justifyContent: 'space-around',
@@ -95,7 +86,7 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(0, 122, 255, 0.5)',
   },
   label: {
-    fontSize: 9,
+    fontSize: 10,
     marginTop: 4,
     color: '#64748B',
     fontWeight: '900',
