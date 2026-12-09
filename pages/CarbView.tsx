@@ -1,5 +1,7 @@
 
 import React from 'react';
+import ComicViewer from '../components/ComicViewer';
+import { COMICS } from '../comicsData';
 import { 
   View, 
   Text, 
@@ -24,6 +26,8 @@ const CarbView: React.FC = () => {
         <Text style={styles.title}>Contagem de Carboidratos</Text>
         <Text style={styles.subtitle}>Não existem alimentos proibidos. O segredo não é o que você come, mas quanto carboidrato tem no prato para ajustar a sua dose de insulina. Sendo assim, seu corpo não vê “lasanha” ou “maçã”. Ele vê Glicose. O seu trabalho é descobrir quanta glicose tem no prato.</Text>
       </View>
+
+      <ComicViewer accent="#32D74B" items={[COMICS.bolus]} />
 
       <View style={styles.section}>
         <View style={styles.badgeContainer}>
@@ -105,6 +109,7 @@ const styles = StyleSheet.create({
     marginBottom: 40,
   },
   title: {
+    fontFamily: '"Bangers", "Comic Neue", sans-serif',
     fontSize: 28,
     fontWeight: '900',
     color: '#FFFFFF',
@@ -124,6 +129,7 @@ const styles = StyleSheet.create({
     marginBottom: 12,
   },
   badge: {
+    transform: [{ rotate: '-2deg' }],
     backgroundColor: 'rgba(59, 130, 246, 0.1)',
     paddingHorizontal: 12,
     paddingVertical: 4,
@@ -136,6 +142,7 @@ const styles = StyleSheet.create({
     textTransform: 'uppercase',
   },
   sectionTitle: {
+    fontFamily: '"Bangers", "Comic Neue", sans-serif',
     fontSize: 24,
     fontWeight: '900',
     color: '#FFFFFF',
@@ -158,7 +165,8 @@ const styles = StyleSheet.create({
     borderRadius: 24,
     padding: 16,
     alignItems: 'center',
-    borderWidth: 1,
+    borderWidth: 2,
+    boxShadow: '3px 3px 0px rgba(96, 165, 250, 0.35)',
     borderColor: 'rgba(255, 255, 255, 0.05)',
   },
   iconCircle: {
@@ -190,7 +198,8 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(255, 255, 255, 0.03)',
     borderRadius: 30,
     padding: 24,
-    borderWidth: 1,
+    borderWidth: 2,
+    boxShadow: '3px 3px 0px rgba(96, 165, 250, 0.35)',
     borderColor: 'rgba(255, 255, 255, 0.05)',
   },
   labelTitle: {
@@ -227,8 +236,9 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(0, 0, 0, 0.2)',
     borderRadius: 20,
     padding: 16,
-    borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.1)',
+    borderWidth: 2,
+    boxShadow: '3px 3px 0px rgba(96, 165, 250, 0.35)',
+    borderColor: 'rgba(255, 255, 255, 0.28)',
   },
   labelHeader: {
     fontSize: 16,

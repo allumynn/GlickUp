@@ -18,7 +18,7 @@ const ChatbotView: React.FC = () => {
   const [messages, setMessages] = useState<ChatMessage[]>([
     { 
       role: 'model', 
-      parts: [{ text: "Oi! Sou o Pâncreo. Posso te ajudar a entender melhor como lidar com o diabetes no dia a dia. O que você quer saber hoje?" }] 
+      parts: [{ text: "E aí! Eu sou o Pancras, chefe da produção de insulina aqui do seu corpo. Manda sua dúvida que eu explico direitinho, sem enrolação. O que você quer saber hoje?" }] 
     }
   ]);
   const [input, setInput] = useState('');
@@ -61,10 +61,10 @@ const ChatbotView: React.FC = () => {
       <View style={styles.header}>
         <View style={styles.headerInfo}>
           <View style={styles.botIcon}>
-            <Bot size={20} color="#FFFFFF" />
+            <img src="/characters/pancras.jpg" alt="Pancras" style={{ width: 36, height: 36, borderRadius: 18, objectFit: 'cover', objectPosition: '50% 15%', display: 'block' }} />
           </View>
           <View>
-            <Text style={styles.headerTitle}>Pâncreo AI</Text>
+            <Text style={styles.headerTitle}>Pancras</Text>
             <View style={styles.statusContainer}>
               <View style={styles.statusDot} />
               <Text style={styles.statusText}>Online</Text>
@@ -142,7 +142,7 @@ const ChatbotView: React.FC = () => {
         </TouchableOpacity>
       </View>
       <Text style={styles.disclaimer}>
-        Atenção: O Pâncreo não substitui seu médico.
+        Atenção: o Pancras é um personagem educativo e não substitui seu médico.
       </Text>
     </KeyboardAvoidingView>
   );
@@ -155,8 +155,9 @@ const styles = StyleSheet.create({
     borderRadius: 30,
     margin: 16,
     overflow: 'hidden',
-    borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.1)',
+    borderWidth: 2,
+    boxShadow: '3px 3px 0px rgba(96, 165, 250, 0.35)',
+    borderColor: 'rgba(255, 255, 255, 0.28)',
   },
   header: {
     flexDirection: 'row',
@@ -220,14 +221,17 @@ const styles = StyleSheet.create({
     maxWidth: '85%',
     padding: 12,
     borderRadius: 20,
+    borderWidth: 3,
+    borderColor: '#0A1020',
+    boxShadow: '3px 3px 0px rgba(2, 6, 15, 0.8)',
   },
   userBubble: {
     backgroundColor: '#007AFF',
-    borderBottomRightRadius: 4,
+    borderBottomRightRadius: 2,
   },
   botBubble: {
-    backgroundColor: 'rgba(255, 255, 255, 0.1)',
-    borderBottomLeftRadius: 4,
+    backgroundColor: '#1E2A4A',
+    borderBottomLeftRadius: 2,
   },
   messageText: {
     fontSize: 14,
@@ -260,8 +264,9 @@ const styles = StyleSheet.create({
     paddingVertical: 6,
     borderRadius: 20,
     marginRight: 8,
-    borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.1)',
+    borderWidth: 2,
+    boxShadow: '3px 3px 0px rgba(96, 165, 250, 0.35)',
+    borderColor: 'rgba(255, 255, 255, 0.28)',
   },
   suggestionText: {
     color: '#94A3B8',
@@ -287,6 +292,9 @@ const styles = StyleSheet.create({
   },
   sendButton: {
     backgroundColor: '#AF52DE',
+    borderWidth: 3,
+    borderColor: '#0A1020',
+    boxShadow: '0px 4px 0px #6B2E91',
     width: 44,
     height: 44,
     borderRadius: 22,

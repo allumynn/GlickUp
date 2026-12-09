@@ -1,5 +1,8 @@
 
 import React from 'react';
+import ComicViewer from '../components/ComicViewer';
+import { COMICS } from '../comicsData';
+import { CartoonIcon } from '../components/CartoonIcons';
 import { 
   View, 
   Text, 
@@ -22,11 +25,13 @@ const SOSView: React.FC = () => {
     <ScrollView contentContainerStyle={styles.scrollContainer}>
       <View style={styles.header}>
         <View style={styles.iconCircle}>
-          <AlertCircle color="#EF4444" size={40} />
+          <CartoonIcon name="sos" size={44} />
         </View>
         <Text style={styles.title}>Protocolos de Crise</Text>
         <Text style={styles.subtitle}>Reaja com calma, siga o algoritmo.</Text>
       </View>
+
+      <ComicViewer accent="#FF453A" items={[COMICS.hipoglicemia, COMICS.hiperglicemia, COMICS.desmaio]} />
 
       <View style={styles.cardContainer}>
         {/* Hyper */}
@@ -162,6 +167,7 @@ const styles = StyleSheet.create({
     marginBottom: 20,
   },
   title: {
+    fontFamily: '"Bangers", "Comic Neue", sans-serif',
     fontSize: 32,
     fontWeight: '900',
     color: '#FFFFFF',
@@ -179,7 +185,8 @@ const styles = StyleSheet.create({
   card: {
     backgroundColor: 'rgba(255, 255, 255, 0.03)',
     borderRadius: 30,
-    borderWidth: 1,
+    borderWidth: 2,
+    boxShadow: '3px 3px 0px rgba(96, 165, 250, 0.35)',
     overflow: 'hidden',
   },
   hypoCard: {
@@ -205,6 +212,7 @@ const styles = StyleSheet.create({
     marginRight: 16,
   },
   cardTitle: {
+    fontFamily: '"Bangers", "Comic Neue", sans-serif',
     fontSize: 24,
     fontWeight: '900',
     color: '#FFFFFF',
@@ -241,7 +249,8 @@ const styles = StyleSheet.create({
     padding: 16,
     borderRadius: 16,
     marginBottom: 12,
-    borderWidth: 1,
+    borderWidth: 2,
+    boxShadow: '3px 3px 0px rgba(96, 165, 250, 0.35)',
     borderColor: 'rgba(255, 255, 255, 0.05)',
   },
   stepNumber: {
@@ -312,7 +321,8 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(239, 68, 68, 0.05)',
     padding: 16,
     borderRadius: 16,
-    borderWidth: 1,
+    borderWidth: 2,
+    boxShadow: '3px 3px 0px rgba(96, 165, 250, 0.35)',
     borderColor: 'rgba(239, 68, 68, 0.2)',
   },
   dangerNoticeTitle: {
