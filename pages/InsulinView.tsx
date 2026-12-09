@@ -1,5 +1,7 @@
 
 import React from 'react';
+import ComicViewer from '../components/ComicViewer';
+import { COMICS } from '../comicsData';
 import { 
   View, 
   Text, 
@@ -21,6 +23,8 @@ const InsulinView: React.FC = () => {
         </Text>
         <Text style={styles.subtitle}>Dominando as ferramentas de correção do seu corpo.</Text>
       </View>
+
+      <ComicViewer accent="#AF52DE" items={[COMICS.suprimento, COMICS.conservacao]} />
 
       <View style={styles.cardGrid}>
         <View style={[styles.card, styles.basalCard]}>
@@ -134,6 +138,7 @@ const styles = StyleSheet.create({
     marginBottom: 40,
   },
   title: {
+    fontFamily: '"Bangers", "Comic Neue", sans-serif',
     fontSize: 32,
     fontWeight: '900',
     color: '#FFFFFF',
@@ -176,6 +181,7 @@ const styles = StyleSheet.create({
     borderRadius: 12,
   },
   cardTitle: {
+    fontFamily: '"Bangers", "Comic Neue", sans-serif',
     fontSize: 20,
     fontWeight: '900',
     color: '#FFFFFF',
@@ -211,6 +217,7 @@ const styles = StyleSheet.create({
     marginBottom: 40,
   },
   sectionTitle: {
+    fontFamily: '"Bangers", "Comic Neue", sans-serif',
     fontSize: 24,
     fontWeight: '900',
     color: '#FFFFFF',
@@ -231,7 +238,8 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(255, 255, 255, 0.03)',
     borderRadius: 20,
     padding: 16,
-    borderWidth: 1,
+    borderWidth: 2,
+    boxShadow: '3px 3px 0px rgba(96, 165, 250, 0.35)',
     borderColor: 'rgba(255, 255, 255, 0.05)',
   },
   activeZoneItem: {
@@ -271,7 +279,8 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(99, 102, 241, 0.1)',
     borderRadius: 30,
     padding: 24,
-    borderWidth: 1,
+    borderWidth: 2,
+    boxShadow: '3px 3px 0px rgba(96, 165, 250, 0.35)',
     borderColor: 'rgba(99, 102, 241, 0.2)',
     gap: 16,
   },
@@ -308,7 +317,8 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(255, 255, 255, 0.03)',
     borderRadius: 30,
     padding: 20,
-    borderWidth: 1,
+    borderWidth: 2,
+    boxShadow: '3px 3px 0px rgba(96, 165, 250, 0.35)',
     borderColor: 'rgba(255, 255, 255, 0.05)',
   },
   silhouette: {
@@ -347,8 +357,9 @@ const styles = StyleSheet.create({
     padding: 10,
     borderRadius: 12,
     width: 140,
-    borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.1)',
+    borderWidth: 2,
+    boxShadow: '3px 3px 0px rgba(96, 165, 250, 0.35)',
+    borderColor: 'rgba(255, 255, 255, 0.28)',
     zIndex: 10,
   },
   tooltipTitle: {

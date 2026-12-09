@@ -1,5 +1,7 @@
 
 import React from 'react';
+import ComicViewer from '../components/ComicViewer';
+import { COMICS } from '../comicsData';
 import { 
   View, 
   Text, 
@@ -35,6 +37,8 @@ const PhysiologyView: React.FC = () => {
         </Text>
         <Text style={styles.subtitle}>Por que seu pâncreas resolveu entrar em greve?</Text>
       </View>
+
+      <ComicViewer accent="#AF52DE" items={[COMICS.mitos]} />
 
       <View style={styles.mainCard}>
         <View style={styles.cardContent}>
@@ -130,6 +134,7 @@ const styles = StyleSheet.create({
     marginBottom: 40,
   },
   title: {
+    fontFamily: '"Bangers", "Comic Neue", sans-serif',
     fontSize: 32,
     fontWeight: '900',
     color: '#FFFFFF',
@@ -148,7 +153,8 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(255, 255, 255, 0.03)',
     borderRadius: 30,
     padding: 24,
-    borderWidth: 1,
+    borderWidth: 2,
+    boxShadow: '3px 3px 0px rgba(96, 165, 250, 0.35)',
     borderColor: 'rgba(255, 255, 255, 0.05)',
     marginBottom: 30,
   },
@@ -167,6 +173,7 @@ const styles = StyleSheet.create({
     borderRadius: 16,
   },
   cardTitle: {
+    fontFamily: '"Bangers", "Comic Neue", sans-serif',
     fontSize: 24,
     fontWeight: '900',
     color: '#FFFFFF',
@@ -191,7 +198,8 @@ const styles = StyleSheet.create({
     borderRadius: 20,
     padding: 16,
     alignItems: 'center',
-    borderWidth: 1,
+    borderWidth: 2,
+    boxShadow: '3px 3px 0px rgba(96, 165, 250, 0.35)',
     borderColor: 'rgba(255, 255, 255, 0.05)',
   },
   stepIcon: {
@@ -215,7 +223,8 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(0, 0, 0, 0.2)',
     borderRadius: 30,
     padding: 24,
-    borderWidth: 1,
+    borderWidth: 2,
+    boxShadow: '3px 3px 0px rgba(96, 165, 250, 0.35)',
     borderColor: 'rgba(255, 255, 255, 0.05)',
   },
   mythsHeader: {
@@ -240,7 +249,8 @@ const styles = StyleSheet.create({
     borderRadius: 20,
     padding: 16,
     gap: 16,
-    borderWidth: 1,
+    borderWidth: 2,
+    boxShadow: '3px 3px 0px rgba(96, 165, 250, 0.35)',
     borderColor: 'rgba(255, 255, 255, 0.05)',
   },
   mythIcon: {
